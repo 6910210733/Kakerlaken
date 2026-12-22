@@ -1,0 +1,18 @@
+{
+  "about": "All artwork here was made for this project: 3D models built from code and rendered with Blender Cycles. Nothing was taken from the commercial board game.",
+  "status": "Usable final art in one consistent style. It is rendered 3D, not hand-painted illustration. To swap in paintings, replace files one for one.",
+  "replace": {
+    "how": "Keep the file name and proportions. No code change is needed. Run `npm run build` afterwards.",
+    "creatures": {
+      "names": ["bat", "fly", "cockroach", "toad", "rat", "scorpion", "spider", "stinkbug"],
+      "<name>.webp": "720x1008, full card art. The frame covers the outer 6%, the top corners (pointed arch) and the lowest 16%.",
+      "<name>-s.webp": "300x420, the same picture for hands and the table.",
+      "thumb/<name>.webp": "128x128, face or most recognisable part. Shown as small as 22 px."
+    },
+    "frame.webp / frame-s.webp": "720x1008 / 300x420, transparent window. The name is live text on the plate at the bottom, so it can be translated. The gem at the top is transparent and gets the creature colour.",
+    "back.webp / back-s.webp": "720x1008 / 300x420, transparent rounded corners.",
+    "table.webp": "1920x1200, table top seen from above.",
+    "ring.webp": "528x528, transparent, inlay in the middle of the table.",
+    "home-wide.webp / home-tall.webp": "1920x1080 / 900x1600, title screen. Keep the left side (wide) or the top (tall) dark for the text."
+  }
+}
